@@ -4,21 +4,25 @@
 **Zu tun:**
 - Ziel des Tools in 1-2 Saetzen festhalten.
 - Klar abgrenzen, was nicht zum MVP gehoert.
-- Kernfluss definieren: Idee -> Vision -> Story -> Board.
+- Kernfluss definieren: Idee -> Vision -> Story -> Iterationsplanung -> Board.
+- Dateibasiertes Projektmodell festlegen (ein Projekt gleichzeitig, Oeffnen/Speichern).
 
 **Erreicht wenn:**
 - Die MVP-Grenzen sind eindeutig dokumentiert.
-- Die Reihenfolge der ersten Umsetzungsschritte ist klar.
+- Der Kernfluss inkl. Iterationsplanung ist eindeutig dokumentiert.
+- Die Persistenzstrategie (Projektdatei als primaere Quelle) ist dokumentiert.
 
 ## Meilenstein 2 - Technisches Grundgeruest und Persistenz
 **Zu tun:**
 - Projektstruktur und App-Startpunkt anlegen.
-- Schlankes Datenmodell fuer `Project`, `Vision`, `Story` und `BoardColumn` festlegen.
-- Lokale Persistenz festlegen und umsetzen, z. B. mit `localStorage` oder `IndexedDB`.
+- Schlankes Datenmodell fuer `Project`, `Vision`, `Story`, `Iteration` und `BoardColumn` festlegen.
+- Dateibasiertes Oeffnen/Speichern von Projektstaenden umsetzen.
+- Optionale lokale Zwischenpersistenz fuer laufende Eingaben festlegen und umsetzen.
 
 **Erreicht wenn:**
 - Die App laeuft lokal ohne manuelle Vorarbeit.
-- Daten bleiben nach Neuladen erhalten und sind weiter bearbeitbar.
+- Projektdaten koennen als Datei gespeichert und erneut geoeffnet werden.
+- Optional zwischengespeicherte lokale Daten verhalten sich konsistent zum Dateistand.
 
 ## Meilenstein 3 - Projekt, Vision und Brainstorming
 **Zu tun:**
@@ -34,31 +38,32 @@
 **Zu tun:**
 - Stories anlegen, bearbeiten und loeschen.
 - Wichtige Felder festlegen: Titel, Beschreibung, Status, Prioritaet.
-- Stories so anzeigen, dass sie gut sortiert und bewertet werden koennen.
+- Stories so anzeigen, dass sie gut priorisiert und fuer Iterationen ausgewaehlt werden koennen.
 
 **Erreicht wenn:**
 - Erste Stories lassen sich ohne Umwege pflegen.
-- Die Story-Liste taugt als belastbare Planungsbasis.
+- Die Story-Liste taugt als belastbare Planungsbasis fuer die Iterationsplanung.
 
-## Meilenstein 5 - Kanban-Board
+## Meilenstein 5 - Iterationsplanung
 **Zu tun:**
-- Ein Board mit klaren Spalten aufbauen: Backlog, In Progress, Testing, Done.
+- Stories priorisierbar machen.
+- Eine Teilmenge fuer die naechste Produkt-Iteration auswaehlbar machen.
+- Klar markieren, welche Stories in die aktive Iteration uebernommen sind.
+
+**Erreicht wenn:**
+- Klar ist, welche Stories als Naechstes umgesetzt werden.
+- Die aktive Iteration ist direkt aus dem Tool ablesbar.
+
+## Meilenstein 6 - Kanban-Board
+**Zu tun:**
+- Ein Board mit klaren Spalten aufbauen: Todo, Work, Done.
+- Nur Stories der aktiven Iteration im Board fuehren.
 - Stories zwischen den Spalten verschieben.
 - Den aktuellen Arbeitsstand auf einen Blick sichtbar machen.
 
 **Erreicht wenn:**
-- Der Status einer Story ist sofort erkennbar.
-- Der Weg von offen bis erledigt laeuft direkt in der App.
-
-## Meilenstein 6 - Inkrementelle Planung und Priorisierung
-**Zu tun:**
-- Stories priorisierbar machen.
-- Naechste sinnvolle Schritte hervorheben.
-- Optional eine grobe Aufwandschaetzung pro Story erfassen.
-
-**Erreicht wenn:**
-- Klar ist, was als Naechstes umgesetzt werden soll.
-- Die naechsten Arbeitsschritte sind direkt aus dem Tool ablesbar.
+- Der Status einer Iterations-Story ist sofort erkennbar.
+- Der Weg von Todo bis Done laeuft direkt in der App.
 
 ## Meilenstein 7 - TDD-Unterstuetzung und Stabilisierung
 **Zu tun:**

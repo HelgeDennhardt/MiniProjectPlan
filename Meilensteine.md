@@ -1,13 +1,5 @@
 # Meilensteine fuer MiniProjectPlan
 
-## Ausgangspunkt
-Die `README.md` beschreibt die Produkt-Vision bereits knapp genug. Diese Datei soll deshalb vor allem den MVP eingrenzen und die naechsten Schritte in eine gute Reihenfolge bringen.
-
-## Leitlinien
-- Erst Kern-Workflow, dann Komfort.
-- Jede Stufe soll allein nutzbar sein.
-- Kleine, testbare Schritte statt grossem Wurf.
-
 ## Meilenstein 1 - MVP festlegen
 **Zu tun:**
 - Ziel des Tools in 1-2 Saetzen festhalten.
